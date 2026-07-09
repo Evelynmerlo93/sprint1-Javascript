@@ -1,6 +1,11 @@
 import * as Mathy from '../common/Mathy'
+import { sqrt as mySqrt, square as mySquare } from '../common/Mathy'
+import _ from 'lodash'
+import { add } from '../common/Mathy'
+import lodash from 'lodash'
 import * as IndexImport from '../common'
 // WRITE YOUR IMPORT STATEMENTS HERE
+
 
 test('can import Mathy', () => {
   // this one's already done! You're welcome :)
